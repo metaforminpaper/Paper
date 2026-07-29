@@ -4,7 +4,9 @@ Installation
 1. Clone the repository
 
 git clone https://github.com/metaforminpaper/Paper
+
 cd metaformin_Code
+
 2. Open Jupyter Notebook files
 
 metaformin_Code.ipynb
