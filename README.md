@@ -13,4 +13,4 @@ metaformin_Code.ipynb
 
 3. Change your path Dataset & Run all cell
 
-data = pd.read_csv('Path to metaformin_Dataset.csv')
+data = pd.read_csv('Path to DATA.csv')
